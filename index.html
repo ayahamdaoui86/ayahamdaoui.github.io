@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aya Hamdaoui | Portfolio IAID</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --accent-color: #38bdf8;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+        body { background-color: var(--bg-color); color: var(--text-main); padding: 40px 20px; }
+        .wrapper { max-width: 900px; margin: 0 auto; }
+        
+        /* Profile Header */
+        .profile-card { background: var(--card-bg); padding: 30px; border-radius: 20px; text-align: center; border: 1px solid #334155; margin-bottom: 30px; }
+        .profile-card h1 { font-size: 2.5rem; color: var(--text-main); margin-bottom: 5px; }
+        .profile-card h2 { font-size: 1.2rem; color: var(--accent-color); font-weight: 400; margin-bottom: 20px; }
+        
+        /* Info Links */
+        .meta-info { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-bottom: 20px; }
+        .meta-info a, .meta-info span { color: var(--text-muted); text-decoration: none; font-size: 0.95rem; display: flex; align-items: center; gap: 8px; }
+        .meta-info a:hover { color: var(--accent-color); }
+
+        /* Sections */
+        .section-title { font-size: 1.4rem; color: var(--accent-color); margin: 35px 0 15px 0; border-bottom: 1px solid #334155; padding-bottom: 8px; }
+        .bio { color: var(--text-muted); line-height: 1.7; font-size: 1.05rem; }
+        
+        /* Grid list */
+        .grid-box { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+        @media (max-width: 600px) { .grid-box { grid-template-columns: 1fr; } }
+        
+        .box { background: var(--card-bg); padding: 20px; border-radius: 12px; border: 1px solid #334155; }
+        .box h4 { margin-bottom: 10px; font-size: 1.1rem; }
+        .box p { color: var(--text-muted); font-size: 0.95rem; }
+        .year { color: var(--accent-color); font-size: 0.85rem; font-weight: bold; }
+
+        /* Badges */
+        .badges { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
+        .tag { background: #334155; color: var(--text-main); padding: 6px 12px; border-radius: 8px; font-size: 0.85rem; }
+
+        footer { text-align: center; margin-top: 60px; color: var(--text-muted); font-size: 0.85rem; }
+    </style>
+</head>
+<body>
+
+    <div class="wrapper">
+        <!-- Header -->
+        <div class="profile-card">
+            <h1>Aya Hamdaoui</h1>
+            <h2>Étudiante en Intelligence Artificielle & Ingénierie des Données</h2>
+            
+            <div class="meta-info">
+                <a href="tel:+212664156525"><i class="fa-solid fa-phone"></i> +212 664 156 525</a>
+                <a href="mailto:Ayahamdaoui922@gmail.com"><i class="fa-solid fa-envelope"></i> Ayahamdaoui922@gmail.com</a>
+                <span><i class="fa-solid fa-location-dot"></i> Maroc</span>
+            </div>
+        </div>
+
+        <!-- Profil -->
+        <h3 class="section-title">À Propos de Moi</h3>
+        <p class="bio">
+            Étudiante sérieuse, motivée et passionnée par l'informatique, l'intelligence artificielle et les nouvelles technologies. Actuellement en première année de la filière Intelligence Artificielle et Ingénierie des Données (IAID), je développe mes compétences en programmation, bases de données et développement web. Je suis capable de travailler en équipe, d'apprendre rapidement et de m'adaptée à de nouveaux environnements.
+        </p>
+        <p class="bio" style="margin-top: 10px;"><strong>Objectif :</strong> À la recherche d'un stage d'observation ou d'initiation afin de mettre en pratique mes connaissances académiques, renforcer mes compétences techniques et acquérir une expérience professionnelle enrichissante.</p>
+
+        <!-- Formations & Langues -->
+        <div class="grid-box" style="margin-top: 20px;">
+            <div>
+                <h3 class="section-title">Formation</h3>
+                <div class="box" style="margin-bottom: 15px;">
+                    <span class="year">2025 - 2026</span>
+                    <h4>EST - Filière IAID</h4>
+                    <p>Première année en Intelligence Artificielle et Ingénierie des Données.</p>
+                </div>
+                <div class="box">
+                    <span class="year">2024 - 2025</span>
+                    <h4>Baccalauréat Sciences Physiques</h4>
+                    <p>Diplôme de Baccalauréat.</p>
+                </div>
+            </div>
+            
+            <div>
+                <h3 class="section-title">Langues</h3>
+                <div class="box" style="height: calc(100% - 55px); display: flex; flex-direction: column; justify-content: center; gap: 15px;">
+                    <p><strong>Arabe:</strong> Langue maternelle</p>
+                    <p><strong>Français:</strong> Niveau intermédiaire (B2)</p>
+                    <p><strong>Anglais:</strong> Niveau intermédiaire (B1)</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Projets -->
+        <h3 class="section-title">Projets Académiques</h3>
+        <div class="grid-box">
+            <div class="box"><h4>Développement C</h4><p>Développement de programmes en langage C.</p></div>
+            <div class="box"><h4>Python & Java</h4><p>Réalisation d'applications simples en Python et Java.</p></div>
+            <div class="box"><h4>Modélisation UML</h4><p>Modélisation UML de systèmes informatiques.</p></div>
+            <div class="box"><h4>Web Dev</h4><p>Création de pages web statiques avec HTML et CSS.</p></div>
+            <div class="box"><h4>Bases de données</h4><p>Conception et manipulation de bases de données SQL.</p></div>
+            <div class="box"><h4>Machine Learning</h4><p>Initiation au Machine Learning et à l'analyse de données.</p></div>
+        </div>
+
+        <!-- Compétences -->
+        <h3 class="section-title">Compétences Techniques</h3>
+        <div class="badges">
+            <span class="tag">C</span><span class="tag">Python</span><span class="tag">Java</span>
+            <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">SQL</span>
+            <span class="tag">UML</span><span class="tag">Machine Learning</span>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 Aya Hamdaoui. Réalisé avec passion.</p>
+        </footer>
+    </div>
+
+</body>
+</html>
